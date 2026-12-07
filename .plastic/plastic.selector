@@ -1,0 +1,4 @@
+repository "Roguelike/Roguelike@1375546201929@cloud"
+  path "/"
+    br "/main"
+    co "/main"
